@@ -1,0 +1,46 @@
+{
+    "name": "chrome-scraper-extension",
+    "version": "1.0.0",
+    "description": "Production-grade Chrome extension for intelligent web scraping with AI post-processing",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "node build.js",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "zustand": "^4.4.7",
+        "@tanstack/react-query": "^5.17.9",
+        "onnxruntime-web": "^1.16.3",
+        "xlsx": "^0.18.5",
+        "resend": "^3.0.0",
+        "node-telegram-bot-api": "^0.64.0",
+        "@google/generative-ai": "^0.12.0",
+        "clsx": "^2.0.0",
+        "tailwind-merge": "^2.2.0",
+        "class-variance-authority": "^0.7.0",
+        "lucide-react": "^0.303.0"
+    },
+    "devDependencies": {
+        "@types/react": "^18.2.45",
+        "@types/react-dom": "^18.2.18",
+        "@types/node": "^20.10.6",
+        "@types/chrome": "^0.0.258",
+        "@types/node-telegram-bot-api": "^0.64.0",
+        "@vitejs/plugin-react": "^4.2.1",
+        "vite": "^5.0.10",
+        "typescript": "^5.3.3",
+        "tailwindcss": "^3.4.0",
+        "tailwindcss-animate": "^1.0.7",
+        "autoprefixer": "^10.4.16",
+        "postcss": "^8.4.32",
+        "@typescript-eslint/eslint-plugin": "^6.16.0",
+        "@typescript-eslint/parser": "^6.16.0",
+        "eslint": "^8.56.0",
+        "eslint-plugin-react-hooks": "^4.6.0",
+        "eslint-plugin-react-refresh": "^0.4.5",
+        "vite-plugin-static-copy": "^1.0.0"
+    }
+}
